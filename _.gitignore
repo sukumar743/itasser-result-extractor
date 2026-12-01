@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+*.xlsx
+# saved result pages and their asset folders
+*.html
+*.htm
+*_files/
